@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Website - Web Development Environment</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1><i class="fas fa-code"></i> WebDev Setup</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Web Development Environment</h1>
+                <p class="hero-subtitle">Complete setup with VSCode, GitHub CLI, and CI/CD pipeline</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="showFeatures()">
+                        <i class="fas fa-rocket"></i> Explore Features
+                    </button>
+                    <button class="btn btn-secondary" onclick="openGitHub()">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Environment Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-code"></i>
+                        <h3>VSCode Integration</h3>
+                        <p>Full VSCode setup with CLI access and essential extensions</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub CLI</h3>
+                        <p>Seamless GitHub integration for repository management</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-cogs"></i>
+                        <h3>CI/CD Pipeline</h3>
+                        <p>Automated deployment with GitHub Actions</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-eye"></i>
+                        <h3>Live Preview</h3>
+                        <p>WYSIWYG experience with live server and hot reload</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tools" class="tools">
+            <div class="container">
+                <h2>Installed Tools</h2>
+                <div class="tools-list">
+                    <div class="tool-item">
+                        <strong>Live Server:</strong> Real-time preview of your websites
+                    </div>
+                    <div class="tool-item">
+                        <strong>Prettier:</strong> Code formatting for consistency
+                    </div>
+                    <div class="tool-item">
+                        <strong>ESLint:</strong> JavaScript linting and error detection
+                    </div>
+                    <div class="tool-item">
+                        <strong>GitHub CLI:</strong> Command-line GitHub integration
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Web Development Environment. Ready for coding!</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
